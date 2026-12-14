@@ -1,0 +1,29 @@
+{
+  "config": "rev_nostop_nocosts",
+  "period": "2016-01-01 .. 2026-11-20",
+  "years": 10.02,
+  "start_capital": 1000000,
+  "final_equity": 1253289.0225730224,
+  "total_pnl_net": 469705.9400000004,
+  "total_pnl_gross": 469705.9400000004,
+  "total_costs": 0.0,
+  "costs_pct_of_gross": 0.0,
+  "avg_pnl_per_trade": 139.5857176820209,
+  "avg_ret_pct_per_trade": 0.1246899165557822,
+  "n_trades": 3365,
+  "win_rate_pct": 58.51411589895988,
+  "avg_hold_days": 5.586627043090639,
+  "cagr_pct": 2.2788196702581143,
+  "sharpe": 0.2131214110388253,
+  "max_drawdown_pct": -60.696624754636794,
+  "avg_exposure_pct": 79.77520684468575,
+  "turnover_per_year": 140.3228673062303,
+  "benchmark_final": 1798188.36,
+  "benchmark_cagr_pct": 6.03104845027298,
+  "benchmark_maxdd_pct": -46.38966672795182,
+  "exits_by_reason": {
+    "rank_out": 3358,
+    "end_of_test": 5,
+    "no_data": 2
+  }
+}
